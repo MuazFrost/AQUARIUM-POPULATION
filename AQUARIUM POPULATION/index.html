@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aquarium Fish Counter</title>
+</head>
+<body>
+  <h2>Aquarium Population</h2>
+  <p id="output"></p>
+
+  <script>
+    let populationLimit = 10;
+    let currentFish = 0;
+    let output = document.getElementById("output");
+
+    while (currentFish <= populationLimit) {
+     
+      let roomLeft = populationLimit - currentFish;
+
+      output.innerHTML += "There's room for " + roomLeft + " more fish.<br>";
+       currentFish++;
+
+    }
+  </script>
+</body>
+</html>
